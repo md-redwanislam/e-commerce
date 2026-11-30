@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { saveTokens } from "../utils/auth";
 
 function Login() {
-  const BASE = import.meta.env.VITE_DJANGO_BASE_URL;
+  const BASE = import.meta.env.DJANGO_BASE_URL;
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
