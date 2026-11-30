@@ -13,7 +13,7 @@ function CheckoutPage() {
 
   const nav = useNavigate();
   const { clearCart } = useCart();
-  const BASEURL = import.meta.env.DJANGO_BASE_URL;
+  const BASEURL = import.meta.env.VITE_DJANGO_BASE_URL;
 
   const handleChange = (e) =>
     setForm({ ...form, [e.target.name]: e.target.value });
@@ -22,7 +22,7 @@ function CheckoutPage() {
     e.preventDefault();
 
     try {
-      const res = await authFetch(`${BASEURL}/api/orders/create/`, {
+      const res = await authFetch(`${BASEURL}/api/orders/`, {
         method: "POST",
         body: JSON.stringify(form),
       });
