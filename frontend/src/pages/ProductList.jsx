@@ -6,7 +6,7 @@ function ProductList() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const BASEURL = import.meta.env.DJANGO_BASE_URL;
+  const BASEURL = import.meta.env.VITE_DJANGO_BASE_URL;
 
   useEffect(() => {
     fetch(`${BASEURL}/api/products/`)
@@ -33,7 +33,7 @@ function ProductList() {
   if (error) {
     return <div>Error: {error}</div>;
   }
-
+  console.log(products);
   return (
     <div className="min-h-screen bg-gray-100">
       <h1 className="text-3xl font-bold text-center py-5 bg-white shadow-md">

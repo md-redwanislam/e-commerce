@@ -4,7 +4,7 @@ import { authFetch } from "../utils/auth";
 const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {
-  const BASEURL = import.meta.env.DJANGO_BASE_URL;
+  const BASEURL = import.meta.env.VITE_DJANGO_BASE_URL;
   const [cartItems, setCartItems] = useState([]);
   const [total, setTotal] = useState(0);
 

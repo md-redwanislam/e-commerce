@@ -4,7 +4,7 @@ import { useCart } from "../context/CartContext";
 
 function ProductDetails() {
   const { id } = useParams();
-  const BASEURL = import.meta.env.DJANGO_BASE_URL;
+  const BASEURL = import.meta.env.VITE_DJANGO_BASE_URL;
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
