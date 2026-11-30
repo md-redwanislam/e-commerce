@@ -3,7 +3,7 @@ import { useCart } from "../context/CartContext";
 
 function CartPage() {
   const { cartItems, total, removeFromCart, updateQuantity } = useCart();
-  const BASEURL = import.meta.env.DJANGO_BASE_URL;
+  const BASEURL = import.meta.env.VITE_DJANGO_BASE_URL;
   console.log("Cart Items:", cartItems);
 
   return (
