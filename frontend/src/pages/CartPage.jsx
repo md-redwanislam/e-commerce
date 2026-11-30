@@ -6,7 +6,7 @@ function CartPage() {
   const BASEURL = import.meta.env.VITE_DJANGO_BASE_URL;
 
   return (
-    <div className="pt-20 min-h-screen bg-gray-100 p-8">
+    <div className="min-h-screen bg-gray-100 p-8 sm:pt-20">
       <h1 className="text-3xl font-bold mb-6 text-center">🛒 Your Cart</h1>
       {cartItems.length === 0 ? (
         <p className="text-center text-gray-600">Your cart is empty.</p>
