@@ -33,7 +33,7 @@ function ProductList() {
   if (error) {
     return <div>Error: {error}</div>;
   }
-  console.log(products);
+
   return (
     <div className="min-h-screen bg-gray-100">
       <h1 className="text-3xl font-bold text-center py-5 bg-white shadow-md">
